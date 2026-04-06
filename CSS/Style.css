@@ -28,16 +28,24 @@ body {
   background-color: var(--NegroProfundo);
 }
 
-.LetraEspecial {
+#LetraEspecialNav {
   font-family: "Orbitron", sans-serif;
   color: var(--RojoPrincipal);
   text-shadow: 0 0 10px #FF2E2E;
   font-weight: 700;
 }
 
+
+.Orbitron{
+     font-family: "Orbitron", sans-serif;
+     font-weight:500;
+}
+
 .LetraSecundaria{
     font-family: "Poppins", sans-serif;
 }
+
+/* NAVBAR */
 
 nav {
   opacity: 0;
@@ -60,6 +68,12 @@ nav {
     border-radius:10px;
 }
 
+/* Inicio */
+.LetraEspecial{
+font-family: "Orbitron", sans-serif;
+  color: var(--RojoPrincipal);
+  font-weight: 700;
+}
 /* animaciones */
 @keyframes NAV {
  0%{

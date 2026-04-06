@@ -24,11 +24,22 @@ button {
   box-sizing: border-box;
 }
 
-body{
-    background-color: var(--NegroProfundo);
+body {
+  background-color: var(--NegroProfundo);
 }
 
-nav{
-    background-color: var(--NegroSecundario);
-    border-radius: 0 0 10px 10px;
+.LetraEspecial {
+  font-family: "Orbitron", sans-serif;
+  color: var(--RojoPrincipal);
+  text-shadow: 0 0 10px #FF2E2E;
+  font-weight: 700;
+}
+
+.LetraSecundaria{
+    font-family: "Poppins", sans-serif;
+}
+
+nav {
+  background-color: var(--NegroSecundario);
+  border-radius: 0 0 200px 200px;
 }

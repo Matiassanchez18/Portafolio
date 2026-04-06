@@ -84,6 +84,16 @@ nav {
   background-color: #0b0b0f;
   box-shadow: 0 0 20px rgba(255, 46, 46, 0.5); 
 }
+.divInicio{
+    height: 160px;
+    background-color: var(--NegroSecundario);
+    border-radius: 10px;
+    padding: 10px;
+    border: solid 1px var(--RojoSecundario);
+}
+.numerosInicio{
+    font-size: 50px;
+}
 /* animaciones */
 @keyframes NAV {
   0% {

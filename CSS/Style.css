@@ -48,6 +48,17 @@ nav {
   border-radius: 0 0 50px 50px;
 }
 
+.NavBara{
+    transition: all 0.8s ease;
+}
+
+.NavBara:hover{
+    /* transition: 0.8s; */
+    background-color: #ff2e2e;
+    box-shadow: 0 0 10px #FF2E2E;
+    color: var(--NegroProfundo);
+    border-radius:10px;
+}
 
 /* animaciones */
 @keyframes NAV {

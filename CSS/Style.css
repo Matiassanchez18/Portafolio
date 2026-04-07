@@ -30,7 +30,7 @@ body {
 }
 
 .secciones {
-  margin-top: 300px;
+  margin-top: 150px;
 }
 
 #LetraEspecialNav {
@@ -172,7 +172,7 @@ nav {
 .card-Proyectos {
   border-radius: 10px;
   background-color: var(--NegroSecundario);
-  width: 400px;
+  width: 100%;
   height: 500px;
   border: 1px solid var(--NegroSecundario);
   transition: all 0.3s ease;
@@ -198,6 +198,33 @@ nav {
   object-fit: cover;
 }
 
+
+/* Skills */
+.LogoSkills{
+  background-color: var(--NegroSecundario);
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px;
+  border-radius: 20px;
+  transition: all 0,3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.LogoSkills:hover{
+  transform: scale(1.08);
+  backdrop-filter: blur(10px);
+  background-color: rgba(255,255,255,0.05);
+}
+.imagenSkills{
+  width:60px;
+  transition: transform 0.3s;
+}
+.LogoSkills:hover .imagenSkills {
+  transform: rotate(5deg) scale(1.1);
+}
 /* animaciones y efectos*/
 @keyframes NAV {
   0% {

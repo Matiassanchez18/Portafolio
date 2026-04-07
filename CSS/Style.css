@@ -74,7 +74,7 @@ nav {
   font-weight: 700;
 }
 .ImagenPrincipal {
-    margin-left: 200px;
+  margin-left: 200px;
   width: 300px;
   height: auto;
   object-fit: cover;
@@ -82,29 +82,46 @@ nav {
   padding: 10px;
   border: 3px solid var(--RojoPrincipal);
   background-color: #0b0b0f;
-  box-shadow: 0 0 20px rgba(255, 46, 46, 0.5); 
+  box-shadow: 0 0 20px rgba(255, 46, 46, 0.5);
 }
-.divInicio{
-    height: 160px;
-    background-color: var(--NegroSecundario);
-    border-radius: 10px;
-    padding: 10px;
-    border: solid 1px var(--RojoSecundario);
+.divInicio {
+  height: 160px;
+  background-color: var(--NegroSecundario);
+  border-radius: 10px;
+  padding: 10px;
+  border: solid 1px var(--RojoSecundario);
 }
-.numerosInicio{
-    font-size: 50px;
+.numerosInicio {
+  font-size: 50px;
 }
-.botonInicio{
-   background-color: var(--RojoPrincipal);
-   border-radius: 20px;
-   padding: 15px;
+.botonInicio {
+  background-color: var(--RojoPrincipal);
+  border-radius: 20px;
+  padding: 15px;
 }
 
+.botonInicio2 {
+  border: solid 1px var(--RojoPrincipal);
+  padding: 15px;
+  border-radius: 20px;
+}
 
-.botonInicio2{
-    border: solid 1px var(--RojoPrincipal);
-    padding: 15px;
-    border-radius: 20px;
+.LogoInicial {
+  width: 55px;
+  height: 55px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1px solid var(--NegroSecundario);
+  color: #f1f1f5;
+}
+
+.LogoInicial:hover {
+  border: 1px solid var(--RojoPrincipal);
+  color: #ff2e2e;
+  transform: scale(1.1);
+  transition: 0.6s;
 }
 
 /* animaciones y efectos*/
@@ -123,34 +140,33 @@ nav {
   }
 }
 
-
-.efecto{
-    position: relative;
-    overflow: hidden;
-    color: white;
-    border: 2px solid white;
-    z-index: 1;
+.efecto {
+  position: relative;
+  overflow: hidden;
+  color: white;
+  border: 2px solid white;
+  z-index: 1;
 }
 
-.efecto::after{
-    content: "";
-    position: absolute;
-    inset: 0;
-    background:white;
-    transform: scaleX(0);
-    transform-origin: left;
-    transition: 0.4s ease;
-    z-index: -1;
+.efecto::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: white;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: 0.4s ease;
+  z-index: -1;
 }
 
-.efecto:hover::after{
-    transform: scaleX(1);
+.efecto:hover::after {
+  transform: scaleX(1);
 }
 
-.efecto:hover{
-    color: #0b0b0f;
+.efecto:hover {
+  color: #0b0b0f;
 }
 
-.botonInicio:hover{
-    background-color: var(--RojoSecundario);
+.botonInicio:hover {
+  background-color: var(--RojoSecundario);
 }

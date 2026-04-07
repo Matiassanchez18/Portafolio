@@ -225,6 +225,69 @@ nav {
 .LogoSkills:hover .imagenSkills {
   transform: rotate(5deg) scale(1.1);
 }
+
+
+/* Contacto */
+.contacto{
+  background-color: var(--NegroSecundario);
+}
+
+.formularioContacto {
+  background-color: var(--NegroSecundario);
+  border-radius: 20px;
+ width: 100%;
+}
+
+.inputCustom {
+  background-color: transparent;
+  border: 1px solid #333;
+  color: white;
+  border-radius: 10px;
+  padding: 12px;
+  transition: all 0.3s ease;
+}
+
+.inputCustom::placeholder {
+  color: #aaa;
+}
+
+
+.inputCustom:focus {
+  border: 1px solid var(--RojoPrincipal);
+  box-shadow: 0 0 10px rgba(255, 60, 0, 0.5);
+  background-color: transparent;
+  color: white;
+}
+
+
+.botonEnviar {
+  background-color: var(--RojoPrincipal);
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.botonEnviar:hover {
+  background-color: rgb(200, 40, 0);
+  box-shadow: 0 0 15px rgba(255, 60, 0, 0.6);
+  transform: scale(1.03);
+}
+
+.me{
+  color: var(--RojoSecundario);
+}
+
+.listaContacto{
+  padding: 10px;
+  border-radius: 20px;
+  background-color: rgb(248, 57, 14);
+}
+
+textarea{
+    resize: none;
+}
 /* animaciones y efectos*/
 @keyframes NAV {
   0% {

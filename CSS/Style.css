@@ -31,7 +31,7 @@ body {
 }
 
 .secciones{
-margin-top:10000px ;
+margin-top:100px ;
 }
 
 #LetraEspecialNav {
@@ -142,6 +142,7 @@ transition: 0.5s;
 }
 
 .imagenSobreMI{
+  position: absolute;
   width: 400px;
   height: auto;
   object-fit: cover;
@@ -156,6 +157,17 @@ transition: 0.5s;
   color: var(--RojoPrincipal);
 }
 
+.divImagenSobreMi{
+  margin-left: -50px;
+  color: white;
+  width: 200px;
+  padding: 10px;
+  border-radius:10px;
+  background-color: var(--RojoPrincipal);
+  top: 32%;
+  display: flex;
+  position: relative;
+}
 /* animaciones y efectos*/
 @keyframes NAV {
   0% {
@@ -201,4 +213,16 @@ transition: 0.5s;
 
 .botonInicio:hover {
   background-color: var(--RojoSecundario);
+}
+
+
+/* mediaqueries */
+@media (max-width: 768px) {
+  .imagenSobreMI {
+     position: static;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    padding: 0;
+  }
 }

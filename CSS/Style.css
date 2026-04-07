@@ -30,7 +30,7 @@ body {
 }
 
 .secciones {
-  margin-top: 100px;
+  margin-top: 300px;
 }
 
 #LetraEspecialNav {
@@ -173,14 +173,13 @@ nav {
   border-radius: 10px;
   background-color: var(--NegroSecundario);
   width: 400px;
-  height: 450px;
+  height: 500px;
   border: 1px solid var(--NegroSecundario);
   transition: all 0.3s ease;
 }
 
 .card-Proyectos:hover {
   border: 1px solid var(--RojoPrincipal); 
-  /* 🔥 sombra glow */
   box-shadow: 0 0 15px rgba(255, 60, 0, 0.6),  0 0 30px rgba(255, 60, 0, 0.3);
  transform: translateY(-5px);
 }

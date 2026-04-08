@@ -290,6 +290,18 @@ nav {
 textarea{
     resize: none;
 }
+
+
+/* error 404 */
+.div404{
+ display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+.error404{
+  width:30%;
+ 
+}
 /* animaciones y efectos*/
 @keyframes NAV {
   0% {
